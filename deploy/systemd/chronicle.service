@@ -6,7 +6,7 @@ After=network-online.target
 StartLimitIntervalSec=600
 StartLimitBurst=10
 # Reuses the ntfy alert unit of LifeOS.
-OnFailure=lifeos-notify@%n.service
+OnFailure=notify@%n.service
 
 [Service]
 User=gautam
